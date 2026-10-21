@@ -14,6 +14,8 @@ export interface SiteConfig {
   contact: {
     phone: string;
     phoneDisplay: string;
+    secondaryPhone?: string;
+    secondaryPhoneDisplay?: string;
     emergencyPhone?: string;
     email: string;
     whatsappNumber: string; // international format without + or spaces, e.g. 919876543210
@@ -52,8 +54,8 @@ export interface SiteConfig {
  */
 export const siteConfig: SiteConfig = {
   business: {
-    name: "Apex Industrial Manpower Solutions", // [REPLACE]
-    tradeName: "Apex Workforce Services Pvt. Ltd.", // [REPLACE]
+    name: "Omkar Contractor & Suppliers", // [REPLACE]
+    tradeName: "Omkar Contractor & Suppliers Pvt. Ltd.", // [REPLACE]
     tagline: "Govt. Licensed & 100% Statutorily Compliant Industrial Manpower Supplier",
     description:
       "Supplying certified, disciplined, and reliable industrial workforce to automobile, engineering, pharma, and manufacturing factories across Maharashtra.",
@@ -73,9 +75,11 @@ export const siteConfig: SiteConfig = {
   },
   contact: {
     phone: "+917354328919",
+    secondaryPhone: "+919479801200",
+    secondaryPhoneDisplay: "+91 94798 01200",
     phoneDisplay: "+91 73543 28919",
     emergencyPhone: "+91 73543 28919",
-    email: "contact@apexmanpower.in", // [REPLACE]
+    email: "contact@omkarcontractor.com", // [REPLACE]
     whatsappNumber: "917354328919",
     whatsappDisplay: "+91 73543 28919",
     address: {

@@ -120,11 +120,7 @@ export const Footer: React.FC = () => {
                   {t.nav.about}
                 </Link>
               </li>
-              <li>
-                <Link href="/services" className="hover:text-amber-400 transition-colors">
-                  {t.nav.services}
-                </Link>
-              </li>
+              
               <li>
                 <Link href="/credentials" className="hover:text-amber-400 transition-colors">
                   {t.nav.credentials}
@@ -135,11 +131,7 @@ export const Footer: React.FC = () => {
                   {t.nav.clients}
                 </Link>
               </li>
-              <li>
-                <Link href="/gallery" className="hover:text-amber-400 transition-colors">
-                  {t.nav.gallery}
-                </Link>
-              </li>
+              
               <li>
                 <Link href="/jobs" className="hover:text-amber-400 transition-colors">
                   {t.nav.jobs}

@@ -107,7 +107,7 @@ export const en = {
     notes: "Special Requirements / Shift Details (Optional)",
     notesPlaceholder: "e.g., 2-shift rotation, safety shoes compulsory, overtime requirement...",
     consent:
-      "I authorize Apex Manpower to contact me regarding this manpower requisition. I acknowledge that our information will be handled under the company's Privacy Policy.",
+      "I authorize Omkar Contractor & Suppliers to contact me regarding this manpower requisition. I acknowledge that our information will be handled under the company's Privacy Policy.",
     submitButton: "Submit Manpower Request",
     submitting: "Submitting...",
     successTitle: "Request Received Successfully!",

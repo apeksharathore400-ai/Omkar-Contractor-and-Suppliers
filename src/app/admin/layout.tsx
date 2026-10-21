@@ -7,7 +7,8 @@ import {
   LayoutDashboard,
   Inbox,
   UserCheck,
-  Wrench,
+  FileText,
+  MessageSquare,
   Settings,
   LogOut,
   ExternalLink,
@@ -29,9 +30,10 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
 
   const navLinks = [
     { label: "Dashboard", href: "/admin", icon: <LayoutDashboard className="w-4 h-4" /> },
+    { label: "Documents & Files", href: "/admin/documents", icon: <FileText className="w-4 h-4" /> },
+    { label: "Queries & Inquiries", href: "/admin/queries", icon: <MessageSquare className="w-4 h-4" /> },
     { label: "Manpower Requests", href: "/admin/requests", icon: <Inbox className="w-4 h-4" /> },
     { label: "Worker Applications", href: "/admin/workers", icon: <UserCheck className="w-4 h-4" /> },
-    { label: "Services Manager", href: "/admin/services", icon: <Wrench className="w-4 h-4" /> },
     { label: "Site Settings", href: "/admin/settings", icon: <Settings className="w-4 h-4" /> },
   ];
 

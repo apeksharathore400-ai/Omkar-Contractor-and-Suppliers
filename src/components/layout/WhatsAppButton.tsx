@@ -12,7 +12,7 @@ export const WhatsAppButton: React.FC = () => {
   const greeting =
     language === "hi"
       ? `नमस्ते एपेक्स मैनपावर, हमें हमारे कारखाने के लिए कर्मचारियों की आवश्यकता है। कृपया जानकारी साझा करें।`
-      : `Hello Apex Manpower, we require industrial manpower for our factory. Please connect with us with quotation & compliance details.`;
+      : `Hello Omkar Contractor & Suppliers, we require industrial manpower for our factory. Please connect with us with quotation & compliance details.`;
 
   const whatsappUrl = `https://wa.me/${siteConfig.contact.whatsappNumber}?text=${encodeURIComponent(
     greeting

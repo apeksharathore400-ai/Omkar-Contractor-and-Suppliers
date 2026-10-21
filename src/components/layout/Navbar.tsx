@@ -25,10 +25,8 @@ export const Navbar: React.FC = () => {
   const navItems = [
     { label: t.nav.home, href: "/" },
     { label: t.nav.about, href: "/about" },
-    { label: t.nav.services, href: "/services" },
     { label: t.nav.credentials, href: "/credentials" },
     { label: t.nav.clients, href: "/clients" },
-    { label: t.nav.gallery, href: "/gallery" },
     { label: t.nav.jobs, href: "/jobs" },
     { label: t.nav.contact, href: "/contact" },
   ];
@@ -79,8 +77,7 @@ export const Navbar: React.FC = () => {
             </div>
             <div>
               <div className="font-extrabold text-xl sm:text-2xl tracking-tight text-industrial-950 leading-none flex items-center gap-1.5">
-                <span>APEX</span>
-                <span className="text-amber-600 font-bold">MANPOWER</span>
+                <span>Omkar Contractor & Suppliers</span>
               </div>
               <p className="text-[11px] font-medium text-slate-600 mt-1 flex items-center gap-1">
                 <span>{siteConfig.business.city}</span>

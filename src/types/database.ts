@@ -47,6 +47,7 @@ export interface JobOpening {
   id: string;
   title: string;
   category: WorkerCategory;
+  gender_preference?: 'all' | 'male' | 'female';
   location: string;
   vacancies: number;
   salary_range: string;
@@ -94,6 +95,28 @@ export interface CertificateItem {
   document_preview_type: 'pdf' | 'image' | 'badge';
   is_verified: boolean;
   sort_order: number;
+}
+
+export interface AdminDocument {
+  id: string;
+  title: string;
+  category: 'compliance' | 'labour_licence' | 'gst' | 'esic_pf' | 'wage_sheet' | 'contract' | 'other';
+  file_name: string;
+  file_size?: string;
+  file_url: string; // Base64 data URI or Supabase URL
+  uploaded_at: string;
+  notes?: string;
+}
+
+export interface ContactQuery {
+  id: string;
+  name: string;
+  phone: string;
+  email?: string;
+  subject?: string;
+  message: string;
+  created_at: string;
+  status: 'new' | 'contacted' | 'resolved';
 }
 
 export interface GalleryItem {

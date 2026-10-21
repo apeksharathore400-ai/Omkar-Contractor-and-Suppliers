@@ -8,7 +8,7 @@ import { Lock, Mail, HardHat, ArrowRight, ShieldCheck, CheckCircle2 } from "luci
 
 export default function AdminLoginPage() {
   const router = useRouter();
-  const [email, setEmail] = useState("admin@apexmanpower.com");
+  const [email, setEmail] = useState("admin@omkarcontractor.com");
   const [password, setPassword] = useState("admin123");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -31,7 +31,7 @@ export default function AdminLoginPage() {
   };
 
   const handleQuickDemoLogin = () => {
-    localStorage.setItem("admin_auth", JSON.stringify({ email: "admin@apexmanpower.com", loggedInAt: Date.now() }));
+    localStorage.setItem("admin_auth", JSON.stringify({ email: "admin@omkarcontractor.com", loggedInAt: Date.now() }));
     router.push("/admin");
   };
 
@@ -69,7 +69,7 @@ export default function AdminLoginPage() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 className="w-full text-sm p-3.5 pl-10 rounded-xl bg-slate-900 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-500 font-medium"
-                placeholder="admin@apexmanpower.com"
+                placeholder="admin@omkarcontractor.com"
               />
               <Mail className="w-4 h-4 text-slate-400 absolute left-3.5 top-4" />
             </div>

@@ -56,28 +56,55 @@ export default function ContactPage() {
           <div className="lg:col-span-1 space-y-6">
             {/* Phone Card */}
             <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-              <div className="flex items-center gap-3 mb-3">
+              <div className="flex items-center gap-3 mb-4">
                 <div className="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center">
                   <Phone className="w-5 h-5" />
                 </div>
                 <div>
                   <h3 className="font-bold text-sm text-industrial-950">
-                    {language === "hi" ? "सीधा फोन नंबर" : "Operations Hotline"}
+                    {language === "hi" ? "सीधे संपर्क नंबर" : "Direct Contact Numbers"}
                   </h3>
-                  <span className="text-xs text-slate-500">24/7 Support for Factories</span>
+                  <span className="text-xs text-slate-500">24/7 Operations & Plant Support</span>
                 </div>
               </div>
-              <a
-                href={`tel:${siteConfig.contact.phone}`}
-                className="block text-lg font-bold text-industrial-900 hover:text-amber-600"
-              >
-                {siteConfig.contact.phoneDisplay}
-              </a>
-              {siteConfig.contact.emergencyPhone && (
-                <div className="text-xs text-slate-500 mt-2">
-                  Emergency: <span className="font-medium text-slate-700">{siteConfig.contact.emergencyPhone}</span>
+              
+              <div className="space-y-3">
+                <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-between">
+                  <div>
+                    <span className="block text-[11px] font-semibold text-slate-500 uppercase">Primary Hotline</span>
+                    <a
+                      href="tel:+917354328919"
+                      className="text-base font-bold text-industrial-950 hover:text-amber-600"
+                    >
+                      +91 73543 28919
+                    </a>
+                  </div>
+                  <a
+                    href="tel:+917354328919"
+                    className="text-xs font-bold text-amber-600 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-lg hover:bg-amber-100"
+                  >
+                    Call
+                  </a>
                 </div>
-              )}
+
+                <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-between">
+                  <div>
+                    <span className="block text-[11px] font-semibold text-slate-500 uppercase">Secondary / Operations</span>
+                    <a
+                      href="tel:+919479801200"
+                      className="text-base font-bold text-industrial-950 hover:text-amber-600"
+                    >
+                      +91 94798 01200
+                    </a>
+                  </div>
+                  <a
+                    href="tel:+919479801200"
+                    className="text-xs font-bold text-amber-600 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-lg hover:bg-amber-100"
+                  >
+                    Call
+                  </a>
+                </div>
+              </div>
             </div>
 
             {/* WhatsApp Card */}
@@ -276,7 +303,7 @@ export default function ContactPage() {
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Apex Manpower Office Location"
+                  title="Omkar Contractor & Suppliers Office Location"
                 />
               </div>
             </div>
