@@ -27,7 +27,7 @@ export default function ClientsPage() {
           <h1 className="text-3xl sm:text-5xl font-black text-industrial-950 mt-3 mb-4">
             {language === "hi"
               ? "विश्वसनीय औद्योगिक संयंत्र एवं विनिर्माण इकाइयां"
-              : "Trusted by 48+ Leading Manufacturing Plants Across Maharashtra"}
+              : "Trusted by 48+ Leading Manufacturing Plants Across Madhya Pradesh (Indore, Pithampur, Dewas)"}
           </h1>
           <p className="text-slate-600 text-base sm:text-lg">
             {language === "hi"

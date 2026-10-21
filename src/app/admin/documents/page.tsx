@@ -21,7 +21,7 @@ import {
 const initialAdminDocs: AdminDocument[] = [
   {
     id: "doc-1",
-    title: "Labour Contract Licence (Form VI) - Govt of Maharashtra",
+    title: "Labour Contract Licence (Form VI) - Govt of Madhya Pradesh",
     category: "labour_licence",
     file_name: "Labour_Licence_Form_VI_2026.pdf",
     file_size: "1.2 MB",

@@ -179,7 +179,7 @@ export default function HomePage() {
                 {siteConfig.credentials.labourLicenceNo}
               </div>
               <p className="text-xs text-slate-500 leading-relaxed">
-                Govt. of Maharashtra Labour Commissionerate contractor licence under Section 12(1).
+                Govt. of Madhya Pradesh Labour Department contractor licence under Section 12(1).
               </p>
             </div>
 
@@ -240,42 +240,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. Trust Pillars: Why Industrial Plant Heads Rely On Us */}
-      <section className="py-20 bg-industrial-950 text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <span className="text-xs font-bold uppercase tracking-wider text-amber-400 bg-amber-950/80 px-3 py-1 rounded-full border border-amber-800">
-              {language === "hi" ? "विश्वसनीयता के मानक" : "Industrial Standards"}
-            </span>
-            <h2 className="text-2xl sm:text-4xl font-extrabold text-white mt-3 mb-4">
-              {t.trustPillars.title}
-            </h2>
-            <p className="text-slate-400 text-sm sm:text-base">
-              {t.trustPillars.subtitle}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {siteConfig.keyPillars.map((pillar, idx) => (
-              <div
-                key={idx}
-                className="bg-industrial-900/80 p-6 rounded-2xl border border-industrial-800 hover:border-amber-500/50 transition-colors"
-              >
-                <div className="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center font-bold text-base mb-4 border border-amber-500/20">
-                  0{idx + 1}
-                </div>
-                <h3 className="text-lg font-bold text-white mb-2">
-                  {language === "hi" ? pillar.titleHi : pillar.titleEn}
-                </h3>
-                <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                  {language === "hi" ? pillar.descHi : pillar.descEn}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* 6. Client Feedback & Factory Endorsement */}
       <section className="py-20 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -287,7 +251,7 @@ export default function HomePage() {
             </h2>
             <p className="text-slate-600 text-sm sm:text-base">
               {language === "hi"
-                ? "पुणे और चाकण औद्योगिक क्षेत्र के प्लांट प्रमुखों द्वारा सत्यापित प्रदर्शन"
+                ? "इंदौर और पीथमपुर औद्योगिक क्षेत्र के प्लांट प्रमुखों द्वारा सत्यापित प्रदर्शन"
                 : "Verified feedback from Plant Heads, Factory Managers & HR Leaders."}
             </p>
           </div>

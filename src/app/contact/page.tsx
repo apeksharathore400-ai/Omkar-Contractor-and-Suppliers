@@ -161,7 +161,7 @@ export default function ContactPage() {
                   <h3 className="font-bold text-sm text-industrial-950">
                     {language === "hi" ? "कार्यालय का पता" : "Branch & Head Office"}
                   </h3>
-                  <span className="text-xs text-slate-500">Pune / Chakan Industrial Belt</span>
+                  <span className="text-xs text-slate-500">Indore / Pithampur Industrial Corridor</span>
                 </div>
               </div>
               <p className="text-xs text-slate-700 leading-relaxed">
@@ -290,7 +290,7 @@ export default function ContactPage() {
               <div className="p-4 bg-slate-100 border-b border-slate-200 flex items-center justify-between">
                 <span className="text-xs font-bold text-industrial-950 flex items-center gap-2">
                   <MapPin className="w-4 h-4 text-amber-600" />
-                  Office Location Map (Pune / Chakan Industrial Corridor)
+                  Office Location Map (Indore / Pithampur Industrial Belt)
                 </span>
                 <span className="text-[11px] text-slate-500">Google Maps View</span>
               </div>

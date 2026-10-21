@@ -67,7 +67,7 @@ export default function TermsPage() {
               4. Governing Law & Jurisdiction
             </h2>
             <p>
-              All agreements and terms are governed by the laws of India and the state of Maharashtra. Any disputes are subject to the exclusive jurisdiction of the competent courts in {siteConfig.contact.address.city}, Maharashtra.
+              All agreements and terms are governed by the laws of India and the state of Madhya Pradesh. Any disputes are subject to the exclusive jurisdiction of the competent courts in {siteConfig.contact.address.city}, Madhya Pradesh.
             </p>
           </section>
         </div>

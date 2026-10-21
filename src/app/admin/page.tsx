@@ -38,7 +38,7 @@ export default function AdminDashboardPage() {
       const defaults: AdminDocument[] = [
         {
           id: "doc-1",
-          title: "Labour Contract Licence (Form VI) - Govt of Maharashtra",
+          title: "Labour Contract Licence (Form VI) - Govt of Madhya Pradesh",
           category: "labour_licence",
           file_name: "Labour_Licence_Form_VI_2026.pdf",
           file_size: "1.2 MB",
@@ -104,7 +104,7 @@ export default function AdminDashboardPage() {
           name: "Sunil Shinde (Plant HR)",
           phone: "9823019842",
           email: "sunil.shinde@bplast.com",
-          subject: "Requirement of 25 Machine Helpers for Chakan Plant",
+          subject: "Requirement of 25 Machine Helpers for Pithampur / Indore Plant",
           message: "We need 25 semi-skilled operators for injection moulding shifts starting from 1st of next month. Please share rate quotation and statutory compliance guarantee letter.",
           created_at: "2026-10-21T09:15:00Z",
           status: "new",

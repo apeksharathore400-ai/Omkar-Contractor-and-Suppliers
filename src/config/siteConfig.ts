@@ -50,7 +50,7 @@ export interface SiteConfig {
 /**
  * Single source of truth for business details.
  * Any values needing client customization are labeled with [REPLACE].
- * Defaulted to realistic industrial profile for Chakan/Pune MIDC manufacturing hub.
+ * Defaulted to realistic industrial profile for Indore / Pithampur manufacturing hub.
  */
 export const siteConfig: SiteConfig = {
   business: {
@@ -58,15 +58,15 @@ export const siteConfig: SiteConfig = {
     tradeName: "Omkar Contractor & Suppliers Pvt. Ltd.", // [REPLACE]
     tagline: "Govt. Licensed & 100% Statutorily Compliant Industrial Manpower Supplier",
     description:
-      "Supplying certified, disciplined, and reliable industrial workforce to automobile, engineering, pharma, and manufacturing factories across Maharashtra.",
-    city: "Pune / Chakan / Talegaon MIDC", // [REPLACE]
+      "Supplying certified, disciplined, and reliable industrial workforce to automobile, engineering, pharma, and manufacturing factories across Indore and Madhya Pradesh industrial hubs.",
+    city: "Indore, Madhya Pradesh", // [REPLACE]
     serviceArea: [
-      "Chakan MIDC Phase 1-4",
-      "Bhosari Industrial Area",
-      "Talegaon Industrial Corridor",
-      "Pimpri-Chinchwad (PCMC)",
-      "Ranjangaon MIDC",
-      "Shirwal & Sanaswadi Belts",
+      "Pithampur Industrial Area (Sector 1-3 & SEZ)",
+      "Sanwer Road Industrial Area, Indore",
+      "Pologround Industrial Estate, Indore",
+      "Dewas Industrial Area",
+      "Rau & Mangliya Logistics Corridor",
+      "Pithampur Auto & Pharma Hubs",
     ], // [REPLACE]
     yearsExperience: 14, // [REPLACE]
     workersSuppliedApprox: 3200, // [REPLACE]
@@ -83,13 +83,12 @@ export const siteConfig: SiteConfig = {
     whatsappNumber: "917354328919",
     whatsappDisplay: "+91 73543 28919",
     address: {
-      line1: "Plot No. B-42, Sector 10, PCMC Commercial Complex", // [REPLACE]
-      line2: "Near Spine Road, Chakan Road Junction", // [REPLACE]
-      city: "Pune", // [REPLACE]
-      state: "Maharashtra", // [REPLACE]
-      pincode: "411026", // [REPLACE]
-      googleMapsEmbedUrl:
-        "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120974.7454867994!2d73.74311894451314!3d18.665789647248102!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9e7c0000001%3A0x8898124b81561578!2sChakan%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin",
+      line1: "Plot No. 48, Scheme 78, Near Industrial Area", // [REPLACE] // [REPLACE]
+      line2: "Sanwer Road / Pithampur Connecting Corridor", // [REPLACE] // [REPLACE]
+      city: "Indore", // [REPLACE]
+      state: "Madhya Pradesh", // [REPLACE]
+      pincode: "452010", // [REPLACE]
+      googleMapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117763.55160844783!2d75.7725455986968!3d22.72410972414777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fcad1b410ddb%3A0x96ec4da356240f4!2sIndore%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin",
     },
   },
   credentials: {

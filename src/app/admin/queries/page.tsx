@@ -21,7 +21,7 @@ const initialQueries: ContactQuery[] = [
     name: "Sunil Shinde (Plant HR)",
     phone: "9823019842",
     email: "sunil.shinde@bplast.com",
-    subject: "Requirement of 25 Machine Helpers for Chakan Plant",
+    subject: "Requirement of 25 Machine Helpers for Pithampur / Indore Plant",
     message: "We need 25 semi-skilled operators for injection moulding shifts starting from 1st of next month. Please share rate quotation and statutory compliance guarantee letter.",
     created_at: "2026-10-21T09:15:00Z",
     status: "new",

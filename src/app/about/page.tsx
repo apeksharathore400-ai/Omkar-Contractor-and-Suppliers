@@ -44,10 +44,10 @@ export default function AboutPage() {
             </h2>
             <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
               Founded in {siteConfig.business.foundedYear}, {siteConfig.business.name} began with a simple commitment: 
-              to provide Pune and Maharashtra&apos;s manufacturing sector with reliable, disciplined, and 100% statutorily compliant workforce solutions.
+              to provide Indore and Madhya Pradesh&apos;s manufacturing sector with reliable, disciplined, and 100% statutorily compliant workforce solutions.
             </p>
             <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
-              Over the last decade, as Chakan, Bhosari, and Talegaon grew into global automobile and heavy engineering hubs,
+              Over the last decade, as Pithampur, Sanwer Road, and Dewas grew into prominent automobile and pharmaceutical hubs,
               we expanded our operations to supply over {siteConfig.business.workersSuppliedApprox.toLocaleString()}+ verified workers across {siteConfig.business.factoriesServed}+ active factories.
             </p>
             <div className="pt-2">
@@ -114,7 +114,7 @@ export default function AboutPage() {
               {language === "hi" ? "हमारा विजन (Vision)" : "Our Vision"}
             </h3>
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-              To be recognized as Maharashtra&apos;s most compliant and technologically dependable contract labour supplier for tier-1 OEMs and heavy industries.
+              To be recognized as Madhya Pradesh&apos;s most compliant and technologically dependable contract labour supplier for tier-1 OEMs and heavy industries.
             </p>
           </div>
 

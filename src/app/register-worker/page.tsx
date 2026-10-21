@@ -22,7 +22,7 @@ function RegisterWorkerForm() {
   const [fullName, setFullName] = useState("");
   const [phone, setPhone] = useState("");
   const [experience, setExperience] = useState("1");
-  const [location, setLocation] = useState("Chakan MIDC");
+  const [location, setLocation] = useState("Pithampur Industrial Area");
   const [selectedSkills, setSelectedSkills] = useState<string[]>(
     requestedJob ? [requestedJob] : ["General Factory Helper"]
   );
@@ -272,11 +272,11 @@ function RegisterWorkerForm() {
                     onChange={(e) => setLocation(e.target.value)}
                     className="w-full text-sm p-3.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-amber-500 font-medium bg-white"
                   >
-                    <option value="Chakan MIDC">Chakan MIDC (Phase 1-4)</option>
-                    <option value="Bhosari Industrial Estate">Bhosari Industrial Area</option>
-                    <option value="Talegaon MIDC">Talegaon Industrial Corridor</option>
-                    <option value="Pimpri-Chinchwad">Pimpri - Chinchwad (PCMC)</option>
-                    <option value="Ranjangaon MIDC">Ranjangaon MIDC</option>
+                    <option value="Pithampur Industrial Area">Pithampur Industrial Area (Sector 1-3)</option>
+                    <option value="Sanwer Road Industrial Area">Sanwer Road Industrial Area (Indore)</option>
+                    <option value="Dewas Industrial Area">Dewas Industrial Corridor</option>
+                    <option value="Pologround Indore">Pologround Industrial Estate (Indore)</option>
+                    <option value="Rau - Mangliya Logistics">Rau & Mangliya Logistics Belts</option>
                   </select>
                 </div>
               </div>

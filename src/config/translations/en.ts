@@ -97,7 +97,7 @@ export const en = {
     workerCount: "Number of Workers Needed",
     workerCountPlaceholder: "e.g., 25",
     factoryLocation: "Factory / Plant Location (Industrial Area)",
-    factoryLocationPlaceholder: "e.g., Chakan MIDC Phase 2, Pune",
+    factoryLocationPlaceholder: "e.g., Pithampur Industrial Area / Sanwer Road, Indore",
     durationType: "Engagement Duration",
     durationTemporary: "Short-term / Seasonal (1 - 3 Months)",
     durationMedium: "Medium-term (3 - 12 Months)",
@@ -132,7 +132,7 @@ export const en = {
   },
   footer: {
     aboutText:
-      "Premier licensed labour contractor providing statutorily compliant manpower solutions across Maharashtra manufacturing hubs.",
+      "Premier licensed labour contractor providing statutorily compliant manpower solutions across Indore & Madhya Pradesh manufacturing hubs.",
     quickLinks: "Quick Navigation",
     services: "Manpower Categories",
     credentialsHeader: "Legal & Compliance",

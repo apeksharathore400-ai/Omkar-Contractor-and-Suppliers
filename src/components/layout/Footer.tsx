@@ -36,7 +36,7 @@ export const Footer: React.FC = () => {
                 </h4>
                 <p className="text-xs text-slate-400">
                   {language === "hi"
-                    ? "महाराष्ट्र सरकार एवं श्रम आयुक्त द्वारा प्रमाणित"
+                    ? "मध्य प्रदेश शासन एवं श्रम विभाग द्वारा प्रमाणित"
                     : "Duly registered under Contract Labour (Regulation & Abolition) Act"}
                 </p>
               </div>
