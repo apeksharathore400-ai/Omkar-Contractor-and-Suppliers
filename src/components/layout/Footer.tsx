@@ -53,7 +53,7 @@ export const Footer: React.FC = () => {
           {/* Quick Credential Matrix */}
           <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
             <div className="bg-industrial-950/60 p-3 rounded-lg border border-industrial-800">
-              <span className="text-slate-400 block font-medium">CLRA Licence No:</span>
+              <span className="text-slate-400 block font-medium">Reg. / Licence No:</span>
               <span className="text-white font-mono font-semibold text-sm">
                 {siteConfig.credentials.labourLicenceNo}
               </span>

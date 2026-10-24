@@ -92,12 +92,12 @@ export const siteConfig: SiteConfig = {
     },
   },
   credentials: {
-    labourLicenceNo: "CLRA/MH/PUN/2021/8942", // [REPLACE]
-    gstNo: "27AABCA1234F1Z8", // [REPLACE]
-    pfCode: "MH/PUN/0084512/000", // [REPLACE]
-    esicCode: "31000452180000999", // [REPLACE]
-    panNo: "AABCA1234F", // [REPLACE]
-    msmeRegNo: "UDYAM-MH-26-0048123", // [REPLACE]
+    labourLicenceNo: "INDO260923SE004380",
+    gstNo: "23BILPK6632A1ZM",
+    pfCode: "MPIND2463638000",
+    esicCode: "18000391760000999",
+    panNo: "BILPK6632A",
+    msmeRegNo: "UDYAM-MP-23-0069799",
     isVerified: true,
   },
   keyPillars: [

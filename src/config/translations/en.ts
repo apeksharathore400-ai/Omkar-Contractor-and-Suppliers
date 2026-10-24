@@ -76,7 +76,7 @@ export const en = {
     pf: "Employees' Provident Fund (EPFO) Code",
     esic: "Employees' State Insurance (ESIC) Code",
     pan: "Permanent Account Number (PAN)",
-    downloadCert: "Download Verification PDF",
+    downloadCert: "View Verification & Licences",
     verifiedText: "Verified & Current",
     complianceNote:
       "All monthly ECR PF challans, ESIC contribution slips, and wage register compliance sheets are submitted to client HR teams before billing.",

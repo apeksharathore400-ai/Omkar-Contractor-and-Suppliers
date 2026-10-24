@@ -39,7 +39,7 @@ export default function HomePage() {
               <ShieldCheck className="w-4 h-4 text-emerald-400" />
               <span>{t.hero.badge}</span>
               <span className="text-emerald-500 font-normal">|</span>
-              <span className="font-mono text-emerald-200">CLRA: {siteConfig.credentials.labourLicenceNo}</span>
+              <span className="font-mono text-emerald-200">Reg: {siteConfig.credentials.labourLicenceNo}</span>
             </div>
 
             {/* Main Headline */}
@@ -170,7 +170,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
               <div className="flex items-center justify-between mb-3">
-                <span className="text-xs font-semibold text-slate-500">CLRA LICENCE</span>
+                <span className="text-xs font-semibold text-slate-500">REGISTRATION NO</span>
                 <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded">
                   <CheckCircle2 className="w-3 h-3" /> {t.credentials.verifiedText}
                 </span>

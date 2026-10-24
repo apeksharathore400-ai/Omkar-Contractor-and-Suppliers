@@ -81,12 +81,12 @@ export default function AdminWorkersPage() {
             <thead>
               <tr className="bg-slate-50 text-slate-500 uppercase font-semibold border-b border-slate-200">
                 <th className="p-4">App ID</th>
-                <th className="p-4">Worker Name</th>
+                <th className="p-4">Worker Profile</th>
                 <th className="p-4">Mobile</th>
-                <th className="p-4">Skills / Trades</th>
-                <th className="p-4">Experience</th>
-                <th className="p-4">Preferred Zone</th>
-                <th className="p-4">ID Document</th>
+                <th className="p-4">Job Role(s)</th>
+                <th className="p-4">Experience & Past Work</th>
+                <th className="p-4">Shift & Zone</th>
+                <th className="p-4">Readiness</th>
                 <th className="p-4">Status</th>
               </tr>
             </thead>
@@ -94,23 +94,49 @@ export default function AdminWorkersPage() {
               {filtered.map((w) => (
                 <tr key={w.id} className="hover:bg-slate-50/80 transition-colors">
                   <td className="p-4 font-mono font-bold text-slate-900">{w.id}</td>
-                  <td className="p-4 font-bold text-slate-900">{w.full_name}</td>
+                  <td className="p-4">
+                    <div className="font-bold text-slate-900">{w.full_name}</div>
+                    <div className="text-[11px] text-slate-500 flex items-center gap-1.5 mt-0.5">
+                      {w.gender && (
+                        <span className="capitalize">{w.gender}</span>
+                      )}
+                      {w.age && <span>• {w.age}</span>}
+                    </div>
+                  </td>
                   <td className="p-4 font-medium text-slate-700">{w.phone}</td>
                   <td className="p-4">
                     <div className="flex flex-wrap gap-1">
                       {w.skills.map((s, idx) => (
-                        <span key={idx} className="bg-slate-100 text-slate-700 px-2 py-0.5 rounded text-[11px]">
+                        <span key={idx} className="bg-industrial-950 text-amber-400 font-bold px-2 py-0.5 rounded text-[11px]">
                           {s}
                         </span>
                       ))}
                     </div>
                   </td>
-                  <td className="p-4 text-slate-600">{w.experience_years} Years</td>
-                  <td className="p-4 text-slate-600">{w.preferred_location}</td>
+                  <td className="p-4 text-slate-600">
+                    <div className="font-semibold">{w.experience_years} Yr Experience</div>
+                    {w.previous_work && (
+                      <div className="text-[11px] text-slate-500 truncate max-w-xs">{w.previous_work}</div>
+                    )}
+                  </td>
+                  <td className="p-4 text-slate-600">
+                    <div className="font-medium text-slate-800">{w.preferred_location}</div>
+                    {w.shift_preference && (
+                      <div className="text-[11px] text-slate-500">{w.shift_preference}</div>
+                    )}
+                  </td>
                   <td className="p-4">
-                    <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">
-                      <FileText className="w-3 h-3" /> Private Document
-                    </span>
+                    <div className="flex flex-col gap-0.5 text-[10px]">
+                      {w.has_aadhaar && (
+                        <span className="text-emerald-700 font-semibold">✓ Aadhaar Card</span>
+                      )}
+                      {w.has_bank_account && (
+                        <span className="text-blue-700 font-semibold">✓ Bank Account</span>
+                      )}
+                      {w.fitness_ready && (
+                        <span className="text-slate-600 font-medium">✓ Fit for Lifting</span>
+                      )}
+                    </div>
                   </td>
                   <td className="p-4">
                     <select

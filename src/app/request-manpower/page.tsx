@@ -21,7 +21,7 @@ import {
 function RequestManpowerForm() {
   const { t, language } = useLanguage();
   const searchParams = useSearchParams();
-  const preselectedCategory = searchParams.get("category") || "skilled";
+  const preselectedCategory = searchParams.get("category") || "loading";
 
   const [formData, setFormData] = useState({
     company_name: "",
@@ -269,13 +269,12 @@ function RequestManpowerForm() {
                     }
                     className="w-full text-sm p-3.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-amber-500 font-medium bg-white"
                   >
-                    <option value="skilled">Skilled (CNC, Machinists, Welders, Fitters)</option>
-                    <option value="semi_skilled">Semi-Skilled (Assembly Line, Machine Feeders)</option>
-                    <option value="unskilled">Unskilled (Shop Floor Helpers, Material Movers)</option>
-                    <option value="loading_unloading">Loading & Unloading (Warehouse, Truck Turnaround)</option>
-                    <option value="housekeeping">Industrial Housekeeping & 5S Cleaning</option>
-                    <option value="security">Industrial Security Guards</option>
-                    <option value="other">Mixed / Turnkey Deployment</option>
+                    <option value="loading">{language === "hi" ? "लोडिंग (Loading)" : "Loading"}</option>
+                    <option value="production">{language === "hi" ? "प्रोडक्शन (Production)" : "Production"}</option>
+                    <option value="unloading">{language === "hi" ? "अनलोडिंग (Unloading)" : "Unloading"}</option>
+                    <option value="packing">{language === "hi" ? "पैकिंग (Packing)" : "Packing"}</option>
+                    <option value="shifting">{language === "hi" ? "शिफ्टिंग (Shifting)" : "Shifting"}</option>
+                    <option value="all_type_labour">{language === "hi" ? "ऑल टाइप लेबर (All Type Labour)" : "All Type Labour"}</option>
                   </select>
                 </div>
 

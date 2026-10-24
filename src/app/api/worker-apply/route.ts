@@ -83,13 +83,28 @@ export async function POST(req: NextRequest) {
       }
     }
 
+    const age = (formData.get('age') as string) || '';
+    const gender = (formData.get('gender') as string) || 'male';
+    const shift_preference = (formData.get('shift_preference') as string) || 'Any Shift';
+    const has_aadhaar = formData.get('has_aadhaar') === 'true';
+    const has_bank_account = formData.get('has_bank_account') === 'true';
+    const fitness_ready = formData.get('fitness_ready') === 'true';
+    const previous_work = (formData.get('previous_work') as string) || '';
+
     const newApplication = {
       id: `WRK-${Date.now().toString().slice(-4)}`,
       full_name,
       phone,
-      skills: skills.length > 0 ? skills : ['General Helper'],
+      skills: skills.length > 0 ? skills : ['All Type Labour'],
       experience_years,
       preferred_location: preferred_location || 'Indore / Pithampur',
+      age: age || undefined,
+      gender: gender as any,
+      shift_preference,
+      has_aadhaar,
+      has_bank_account,
+      fitness_ready,
+      previous_work: previous_work || undefined,
       id_proof_filename: savedFilename || 'document_on_file',
       consent_given: true,
       status: 'new' as const,
@@ -105,7 +120,7 @@ export async function POST(req: NextRequest) {
           {
             full_name,
             phone,
-            skills: skills.length > 0 ? skills : ['General Helper'],
+            skills: skills.length > 0 ? skills : ['All Type Labour'],
             experience_years,
             preferred_location: preferred_location || 'Indore / Pithampur',
             id_proof_filename: savedFilename || 'document_on_file',

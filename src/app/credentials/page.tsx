@@ -7,28 +7,17 @@ import { initialCertificates } from "@/lib/supabase/mockDb";
 import { useLanguage } from "@/lib/i18n/context";
 import {
   ShieldCheck,
-  FileCheck,
-  Download,
-  Printer,
   CheckCircle2,
-  AlertTriangle,
   Scale,
-  Building,
-  HelpCircle,
-  ExternalLink,
 } from "lucide-react";
 
 export default function CredentialsPage() {
   const { t, language } = useLanguage();
 
-  const handlePrint = () => {
-    window.print();
-  };
-
   return (
     <div className="py-12 bg-slate-50 min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header & Print Actions */}
+        {/* Header & Manpower Action */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div>
             <span className="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 inline-flex items-center gap-1.5">
@@ -44,13 +33,6 @@ export default function CredentialsPage() {
           </div>
 
           <div className="flex items-center gap-3 shrink-0 no-print">
-            <button
-              onClick={handlePrint}
-              className="inline-flex items-center gap-2 bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 font-bold px-4 py-2.5 rounded-lg text-sm shadow-sm transition-colors"
-            >
-              <Printer className="w-4 h-4 text-slate-500" />
-              <span>{language === "hi" ? "दस्तावेज प्रिंट करें" : "Print Dossier"}</span>
-            </button>
             <Link
               href="/request-manpower"
               className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-5 py-2.5 rounded-lg text-sm shadow-sm transition-colors"
@@ -126,14 +108,10 @@ export default function CredentialsPage() {
 
               <div className="pt-4 border-t border-slate-100 flex items-center justify-between no-print">
                 <span className="text-[11px] text-slate-400">Official Govt. Record</span>
-                <button
-                  type="button"
-                  onClick={() => alert(`Official verification certificate preview for ${cert.licence_number}. Registered in state database.`)}
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-600 hover:text-amber-700"
-                >
-                  <Download className="w-3.5 h-3.5" />
-                  <span>{language === "hi" ? "पीडीएफ डाउनलोड" : "Download PDF"}</span>
-                </button>
+                <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+                  <CheckCircle2 className="w-3 h-3 text-emerald-600" />
+                  {language === "hi" ? "सरकारी सत्यापित" : "Verified Record"}
+                </span>
               </div>
             </div>
           ))}

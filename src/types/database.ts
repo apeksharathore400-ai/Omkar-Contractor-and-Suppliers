@@ -1,6 +1,12 @@
 export type RequestStatus = 'new' | 'in_progress' | 'fulfilled' | 'rejected';
 export type WorkerStatus = 'new' | 'screened' | 'hired' | 'rejected';
 export type WorkerCategory =
+  | 'loading'
+  | 'production'
+  | 'unloading'
+  | 'packing'
+  | 'shifting'
+  | 'all_type_labour'
   | 'skilled'
   | 'semi_skilled'
   | 'unskilled'
@@ -32,9 +38,16 @@ export interface WorkerApplication {
   id: string;
   full_name: string;
   phone: string;
-  skills: string[];
+  skills: string[]; // ['Loading', 'Production', 'Unloading', 'Packing', 'Shifting', 'All Type Labour']
   experience_years: number;
   preferred_location: string;
+  age?: string | number;
+  gender?: 'male' | 'female' | 'all';
+  shift_preference?: string;
+  has_aadhaar?: boolean;
+  has_bank_account?: boolean;
+  fitness_ready?: boolean;
+  previous_work?: string;
   id_proof_filename?: string;
   id_proof_path?: string;
   consent_given: boolean;

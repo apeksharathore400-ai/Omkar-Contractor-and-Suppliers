@@ -6,7 +6,6 @@ import { AdminDocument } from "@/types/database";
 import {
   FileText,
   Upload,
-  Download,
   Trash2,
   Search,
   Filter,
@@ -15,6 +14,7 @@ import {
   Eye,
   Plus,
   AlertCircle,
+  ShieldCheck,
 } from "lucide-react";
 
 // Default initial documents for labour contractor compliance & factory agreements
@@ -154,15 +154,6 @@ export default function AdminDocumentsPage() {
     reader.readAsDataURL(selectedFile);
   };
 
-  const handleDownload = (doc: AdminDocument) => {
-    const a = document.createElement("a");
-    a.href = doc.file_url;
-    a.download = doc.file_name;
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-  };
-
   const handleDelete = (id: string) => {
     if (confirm("Are you sure you want to remove this document?")) {
       const updated = documents.filter((d) => d.id !== id);
@@ -188,7 +179,7 @@ export default function AdminDocumentsPage() {
             Document Repository & Compliance Vault
           </h1>
           <p className="text-xs sm:text-sm text-slate-500 mt-1">
-            Secure admin document storage: upload licences, agreements, wage sheets, and download them instantly.
+            Secure admin document storage: upload licences, agreements, and wage sheets in encrypted compliance vault.
           </p>
         </div>
       </div>
@@ -212,7 +203,7 @@ export default function AdminDocumentsPage() {
         {uploadSuccess && (
           <div className="mb-6 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs flex items-center gap-2">
             <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-            <span>Document uploaded successfully and ready for download from the dashboard table below!</span>
+            <span>Document uploaded successfully and secured in the compliance vault!</span>
           </div>
         )}
 
@@ -330,7 +321,7 @@ export default function AdminDocumentsPage() {
             Available Documents ({filteredDocs.length})
           </h3>
           <span className="text-xs text-slate-500">
-            Directly downloadable for audit, inspections & client reporting
+            Stored securely in compliance vault for audit & inspection verification
           </span>
         </div>
 
@@ -379,14 +370,10 @@ export default function AdminDocumentsPage() {
                     </td>
                     <td className="p-4 text-right">
                       <div className="flex items-center justify-end gap-2">
-                        <button
-                          onClick={() => handleDownload(doc)}
-                          className="inline-flex items-center gap-1.5 bg-industrial-900 hover:bg-industrial-800 text-white font-bold px-3 py-1.5 rounded-lg text-xs shadow-sm transition-colors"
-                          title="Download document to computer"
-                        >
-                          <Download className="w-3.5 h-3.5 text-amber-400" />
-                          <span>Download</span>
-                        </button>
+                        <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-md border border-emerald-200">
+                          <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
+                          <span>Vault Secured</span>
+                        </span>
                         <button
                           onClick={() => handleDelete(doc.id)}
                           className="p-1.5 text-slate-400 hover:text-rose-600 rounded-lg hover:bg-rose-50 transition-colors"

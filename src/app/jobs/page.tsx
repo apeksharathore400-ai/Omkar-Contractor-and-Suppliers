@@ -18,17 +18,22 @@ import {
 
 export default function JobsPage() {
   const { t, language } = useLanguage();
-  const [activeTab, setActiveTab] = useState<"all" | "male" | "female">("all");
+  const [categoryFilter, setCategoryFilter] = useState<string>("all");
 
-  const maleJobs = initialJobOpenings.filter((j) => j.gender_preference === "male");
-  const femaleJobs = initialJobOpenings.filter((j) => j.gender_preference === "female");
+  const categories = [
+    { key: "all", labelEn: "All 6 Jobs", labelHi: "सभी 6 नौकरियां" },
+    { key: "loading", labelEn: "Loading", labelHi: "लोडिंग" },
+    { key: "production", labelEn: "Production", labelHi: "प्रोडक्शन" },
+    { key: "unloading", labelEn: "Unloading", labelHi: "अनलोडिंग" },
+    { key: "packing", labelEn: "Packing", labelHi: "पैकिंग" },
+    { key: "shifting", labelEn: "Shifting", labelHi: "शिफ्टिंग" },
+    { key: "all_type_labour", labelEn: "All Type Labour", labelHi: "ऑल टाइप लेबर" },
+  ];
 
   const displayedJobs =
-    activeTab === "all"
+    categoryFilter === "all"
       ? initialJobOpenings
-      : activeTab === "male"
-      ? maleJobs
-      : femaleJobs;
+      : initialJobOpenings.filter((j) => j.category === categoryFilter);
 
   return (
     <div className="py-12 bg-slate-50 min-h-screen">
@@ -69,48 +74,38 @@ export default function JobsPage() {
               href="/register-worker"
               className="bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold px-6 py-3 rounded-xl text-sm shrink-0 text-center"
             >
-              {language === "hi" ? "अपना नाम दर्ज करें" : "Register with Us"}
+              {language === "hi" ? "श्रमिक फॉर्म भरें" : "Register with Us"}
             </Link>
           </div>
         </div>
 
-        {/* Male / Female Segment Filter Tabs */}
+        {/* 6 Job Category Filter Tabs */}
         <div className="bg-white p-2 sm:p-3 rounded-2xl border border-slate-200 shadow-sm mb-10 flex flex-wrap items-center gap-2">
-          <button
-            onClick={() => setActiveTab("all")}
-            className={`flex-1 sm:flex-none px-6 py-3 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2 ${
-              activeTab === "all"
-                ? "bg-industrial-950 text-white shadow-md"
-                : "text-slate-600 hover:bg-slate-100"
-            }`}
-          >
-            <Users className="w-4 h-4 text-amber-400" />
-            <span>All Openings ({initialJobOpenings.length})</span>
-          </button>
-
-          <button
-            onClick={() => setActiveTab("male")}
-            className={`flex-1 sm:flex-none px-6 py-3 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2 ${
-              activeTab === "male"
-                ? "bg-blue-700 text-white shadow-md"
-                : "text-slate-600 hover:bg-slate-100"
-            }`}
-          >
-            <UserCheck className="w-4 h-4 text-blue-300" />
-            <span>Male Openings (पुरुष कार्यबल) ({maleJobs.length})</span>
-          </button>
-
-          <button
-            onClick={() => setActiveTab("female")}
-            className={`flex-1 sm:flex-none px-6 py-3 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2 ${
-              activeTab === "female"
-                ? "bg-pink-700 text-white shadow-md"
-                : "text-slate-600 hover:bg-slate-100"
-            }`}
-          >
-            <Sparkles className="w-4 h-4 text-pink-300" />
-            <span>Female Openings (महिला कार्यबल) ({femaleJobs.length})</span>
-          </button>
+          {categories.map((cat) => {
+            const isSelected = categoryFilter === cat.key;
+            return (
+              <button
+                key={cat.key}
+                onClick={() => setCategoryFilter(cat.key)}
+                className={`px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 ${
+                  isSelected
+                    ? "bg-industrial-950 text-white shadow-md"
+                    : "text-slate-600 hover:bg-slate-100"
+                }`}
+              >
+                <span>{language === "hi" ? cat.labelHi : cat.labelEn}</span>
+                <span
+                  className={`text-[10px] px-1.5 py-0.2 rounded-full ${
+                    isSelected ? "bg-amber-500 text-slate-950" : "bg-slate-200 text-slate-700"
+                  }`}
+                >
+                  {cat.key === "all"
+                    ? initialJobOpenings.length
+                    : initialJobOpenings.filter((j) => j.category === cat.key).length}
+                </span>
+              </button>
+            );
+          })}
         </div>
 
         {/* Section Notice regarding upcoming pricings */}

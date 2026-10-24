@@ -17,6 +17,12 @@ export const manpowerRequestSchema = z.object({
     .string()
     .email({ message: 'Please enter a valid business email address' }),
   worker_category: z.enum([
+    'loading',
+    'production',
+    'unloading',
+    'packing',
+    'shifting',
+    'all_type_labour',
     'skilled',
     'semi_skilled',
     'unskilled',

@@ -91,34 +91,6 @@ export default function ClientsPage() {
           ))}
         </div>
 
-        {/* Sectors Served Matrix */}
-        <div className="bg-white rounded-2xl border border-slate-200 p-8 mb-16">
-          <h2 className="text-xl font-bold text-industrial-950 mb-6">
-            {language === "hi" ? "हमारे मुख्य औद्योगिक क्षेत्र" : "Key Industry Sectors We Support"}
-          </h2>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 text-center">
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-100">
-              <span className="block font-bold text-sm text-industrial-950 mb-1">Automobile & Auto Components</span>
-              <span className="text-[11px] text-slate-500">Assembly, press shop, CNC lines</span>
-            </div>
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-100">
-              <span className="block font-bold text-sm text-industrial-950 mb-1">Heavy Engineering & Forging</span>
-              <span className="text-[11px] text-slate-500">MIG welding, cutting, grinding</span>
-            </div>
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-100">
-              <span className="block font-bold text-sm text-industrial-950 mb-1">Warehousing & 3PL Logistics</span>
-              <span className="text-[11px] text-slate-500">Truck loading, palletizing, sorting</span>
-            </div>
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-100">
-              <span className="block font-bold text-sm text-industrial-950 mb-1">FMCG & Packaging</span>
-              <span className="text-[11px] text-slate-500">Conveyor packing, labelling</span>
-            </div>
-            <div className="bg-slate-50 p-4 rounded-xl border border-slate-100">
-              <span className="block font-bold text-sm text-industrial-950 mb-1">Electrical & Electronics</span>
-              <span className="text-[11px] text-slate-500">Wire harness, testing, cleanroom</span>
-            </div>
-          </div>
-        </div>
 
         {/* Requisition CTA */}
         <div className="bg-industrial-950 text-white p-8 rounded-2xl flex flex-col md:flex-row items-center justify-between gap-6">

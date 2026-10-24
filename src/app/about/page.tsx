@@ -5,12 +5,6 @@ import Link from "next/link";
 import { siteConfig } from "@/config/siteConfig";
 import { useLanguage } from "@/lib/i18n/context";
 import {
-  ShieldCheck,
-  Award,
-  CheckCircle2,
-  Users,
-  HardHat,
-  Factory,
   Scale,
   ArrowRight,
 } from "lucide-react";
@@ -89,45 +83,6 @@ export default function AboutPage() {
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-
-        {/* Mission, Vision & Core Values */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-          <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-            <div className="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-4">
-              <Award className="w-5 h-5" />
-            </div>
-            <h3 className="text-lg font-bold text-industrial-950 mb-2">
-              {language === "hi" ? "हमारा मिशन (Mission)" : "Our Mission"}
-            </h3>
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-              To empower industrial plants with zero-downtime workforce deployment while ensuring fair compensation, dignifying safety, and prompt social security benefits for every worker.
-            </p>
-          </div>
-
-          <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-            <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-4">
-              <Factory className="w-5 h-5" />
-            </div>
-            <h3 className="text-lg font-bold text-industrial-950 mb-2">
-              {language === "hi" ? "हमारा विजन (Vision)" : "Our Vision"}
-            </h3>
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-              To be recognized as Madhya Pradesh&apos;s most compliant and technologically dependable contract labour supplier for tier-1 OEMs and heavy industries.
-            </p>
-          </div>
-
-          <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-            <div className="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4">
-              <ShieldCheck className="w-5 h-5" />
-            </div>
-            <h3 className="text-lg font-bold text-industrial-950 mb-2">
-              {language === "hi" ? "सुरक्षा एवं कल्याण" : "Worker Safety & Welfare"}
-            </h3>
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-              Strict zero-tolerance for safety violations. Every deployed worker is equipped with ISI-certified PPE, safety shoes, helmets, and mandatory safety protocol training.
-            </p>
           </div>
         </div>
 

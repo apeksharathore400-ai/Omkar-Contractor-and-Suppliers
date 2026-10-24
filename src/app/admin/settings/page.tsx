@@ -17,6 +17,7 @@ export default function AdminSettingsPage() {
     gstNo: siteConfig.credentials.gstNo,
     pfCode: siteConfig.credentials.pfCode,
     esicCode: siteConfig.credentials.esicCode,
+    msmeRegNo: siteConfig.credentials.msmeRegNo || "",
     addressLine1: siteConfig.contact.address.line1,
     addressLine2: siteConfig.contact.address.line2,
   });
@@ -160,6 +161,15 @@ export default function AdminSettingsPage() {
                 type="text"
                 value={formData.esicCode}
                 onChange={(e) => setFormData({ ...formData, esicCode: e.target.value })}
+                className="w-full text-xs p-3 rounded-lg border border-slate-300 font-mono"
+              />
+            </div>
+            <div>
+              <label className="block text-xs font-semibold text-slate-700 mb-1">MSME / Udyam Registration No</label>
+              <input
+                type="text"
+                value={formData.msmeRegNo}
+                onChange={(e) => setFormData({ ...formData, msmeRegNo: e.target.value })}
                 className="w-full text-xs p-3 rounded-lg border border-slate-300 font-mono"
               />
             </div>

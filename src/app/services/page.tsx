@@ -14,13 +14,19 @@ import {
   CheckCircle2,
   ArrowRight,
   ShieldAlert,
+  Package,
+  PackageCheck,
+  ArrowLeftRight,
 } from "lucide-react";
 
 const iconMap: Record<string, React.ReactNode> = {
-  Wrench: <Wrench className="w-6 h-6 text-amber-500" />,
+  Truck: <Truck className="w-6 h-6 text-amber-500" />,
   Factory: <Factory className="w-6 h-6 text-blue-500" />,
-  Users: <Users className="w-6 h-6 text-emerald-500" />,
-  Truck: <Truck className="w-6 h-6 text-purple-500" />,
+  PackageCheck: <PackageCheck className="w-6 h-6 text-emerald-500" />,
+  Package: <Package className="w-6 h-6 text-purple-500" />,
+  ArrowLeftRight: <ArrowLeftRight className="w-6 h-6 text-indigo-500" />,
+  Users: <Users className="w-6 h-6 text-emerald-600" />,
+  Wrench: <Wrench className="w-6 h-6 text-amber-500" />,
   Sparkles: <Sparkles className="w-6 h-6 text-indigo-500" />,
   ShieldCheck: <ShieldCheck className="w-6 h-6 text-rose-500" />,
 };

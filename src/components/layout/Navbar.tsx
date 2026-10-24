@@ -45,7 +45,7 @@ export const Navbar: React.FC = () => {
               {language === "hi" ? "सरकारी अधिकृत" : "Govt. Licensed"}
             </span>
             <span className="hidden md:inline text-slate-300">
-              CLRA No: <strong className="text-white font-mono">{siteConfig.credentials.labourLicenceNo}</strong>
+              Reg. No: <strong className="text-white font-mono">{siteConfig.credentials.labourLicenceNo}</strong>
             </span>
             <span className="hidden lg:inline text-slate-400">|</span>
             <span className="hidden lg:inline text-slate-300">
