@@ -15,6 +15,7 @@ import {
   FileCheck2,
   HardHat,
   ChevronRight,
+  Lock,
 } from "lucide-react";
 
 export const Navbar: React.FC = () => {
@@ -53,15 +54,24 @@ export const Navbar: React.FC = () => {
             </span>
           </div>
 
-          {/* Hotline & Language Switcher */}
-          <div className="flex items-center gap-4 ml-auto">
+          {/* Hotline, Admin Login & Language Switcher */}
+          <div className="flex items-center gap-3 sm:gap-4 ml-auto">
             <a
               href={`tel:${siteConfig.contact.phone}`}
-              className="flex items-center gap-1.5 text-white hover:text-amber-400 transition-colors font-medium"
+              className="flex items-center gap-1.5 text-white hover:text-amber-400 transition-colors font-medium text-xs sm:text-xs"
             >
               <Phone className="w-3 h-3 text-amber-400" />
               <span>{siteConfig.contact.phoneDisplay}</span>
             </a>
+            <span className="text-slate-600 hidden sm:inline">|</span>
+            <Link
+              href="/admin/login"
+              className="inline-flex items-center gap-1.5 text-slate-300 hover:text-amber-400 transition-colors font-medium text-xs"
+              title="Admin Portal"
+            >
+              <Lock className="w-3 h-3 text-amber-400" />
+              <span>Admin Login</span>
+            </Link>
             <LanguageSwitcher variant="compact" />
           </div>
         </div>
@@ -108,7 +118,15 @@ export const Navbar: React.FC = () => {
           </nav>
 
           {/* Action CTAs */}
-          <div className="hidden sm:flex items-center gap-3">
+          <div className="hidden sm:flex items-center gap-2.5">
+            <Link
+              href="/admin/login"
+              className="inline-flex items-center gap-1.5 text-slate-700 hover:text-industrial-950 hover:bg-slate-100 font-semibold px-3 py-2 rounded-lg border border-slate-200 hover:border-slate-300 transition-all text-xs sm:text-sm"
+              title="Admin Management Console"
+            >
+              <Lock className="w-3.5 h-3.5 text-amber-600" />
+              <span>Admin Login</span>
+            </Link>
             <Link
               href="/request-manpower"
               className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 active:bg-amber-700 text-slate-950 font-bold px-4 py-2.5 rounded-lg shadow-sm hover:shadow transition-all text-sm"
@@ -175,6 +193,14 @@ export const Navbar: React.FC = () => {
               className="w-full text-center bg-industrial-900 hover:bg-industrial-800 text-white font-medium py-2.5 rounded-lg text-sm"
             >
               {language === "hi" ? "श्रमिक पंजीकरण (Worker Signup)" : "Worker Registration Form"}
+            </Link>
+            <Link
+              href="/admin/login"
+              onClick={closeMenu}
+              className="w-full text-center bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold py-2.5 rounded-lg text-sm flex items-center justify-center gap-2 transition-colors border border-slate-200"
+            >
+              <Lock className="w-4 h-4 text-amber-600" />
+              <span>Admin Management Login</span>
             </Link>
           </div>
         </div>

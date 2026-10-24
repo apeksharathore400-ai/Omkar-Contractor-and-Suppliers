@@ -83,11 +83,11 @@ export const siteConfig: SiteConfig = {
     whatsappNumber: "917354328919",
     whatsappDisplay: "+91 73543 28919",
     address: {
-      line1: "Plot No. 48, Scheme 78, Near Industrial Area", // [REPLACE] // [REPLACE]
-      line2: "Sanwer Road / Pithampur Connecting Corridor", // [REPLACE] // [REPLACE]
-      city: "Indore", // [REPLACE]
-      state: "Madhya Pradesh", // [REPLACE]
-      pincode: "452010", // [REPLACE]
+      line1: "Ward Colony - Baijnath Dham Colony (Revati), S.R. Sanwer",
+      line2: "Patel Colony, Malharganj (63 m from Malviya Samaj Dharamshala)",
+      city: "Indore",
+      state: "Madhya Pradesh",
+      pincode: "453112",
       googleMapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117763.55160844783!2d75.7725455986968!3d22.72410972414777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fcad1b410ddb%3A0x96ec4da356240f4!2sIndore%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin",
     },
   },

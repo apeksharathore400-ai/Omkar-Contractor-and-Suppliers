@@ -37,7 +37,12 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
     { label: "Site Settings", href: "/admin/settings", icon: <Settings className="w-4 h-4" /> },
   ];
 
-  const handleSignOut = () => {
+  const handleSignOut = async () => {
+    try {
+      await fetch("/api/admin/logout", { method: "POST" });
+    } catch (e) {
+      // Ignore network errors on logout
+    }
     localStorage.removeItem("admin_auth");
     router.push("/admin/login");
   };
