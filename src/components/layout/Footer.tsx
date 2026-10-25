@@ -45,17 +45,23 @@ export const Footer: React.FC = () => {
               href="/credentials"
               className="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-400 hover:text-amber-300 underline underline-offset-4"
             >
-              <span>{t.credentials.downloadCert}</span>
+              <span>{t.credentials.viewCert}</span>
               <ExternalLink className="w-3.5 h-3.5" />
             </Link>
           </div>
 
           {/* Quick Credential Matrix */}
-          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 text-xs">
             <div className="bg-industrial-950/60 p-3 rounded-lg border border-industrial-800">
               <span className="text-slate-400 block font-medium">Reg. / Licence No:</span>
               <span className="text-white font-mono font-semibold text-sm">
                 {siteConfig.credentials.labourLicenceNo}
+              </span>
+            </div>
+            <div className="bg-industrial-950/60 p-3 rounded-lg border border-industrial-800">
+              <span className="text-slate-400 block font-medium">UDYAM Reg. No:</span>
+              <span className="text-white font-mono font-semibold text-sm">
+                {siteConfig.credentials.msmeRegNo}
               </span>
             </div>
             <div className="bg-industrial-950/60 p-3 rounded-lg border border-industrial-800">

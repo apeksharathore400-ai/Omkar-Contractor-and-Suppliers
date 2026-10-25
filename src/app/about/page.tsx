@@ -42,7 +42,7 @@ export default function AboutPage() {
             </p>
             <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
               Over the last decade, as Pithampur, Sanwer Road, and Dewas grew into prominent automobile and pharmaceutical hubs,
-              we expanded our operations to supply over {siteConfig.business.workersSuppliedApprox.toLocaleString()}+ verified workers across {siteConfig.business.factoriesServed}+ active factories.
+              we expanded our operations to supply over {siteConfig.business.workersSuppliedApprox.toLocaleString()}+ verified and disciplined workers across key industrial sectors.
             </p>
             <div className="pt-2">
               <div className="flex items-center gap-3">
@@ -76,10 +76,10 @@ export default function AboutPage() {
               </div>
               <div>
                 <div className="font-bold text-sm text-industrial-950">
-                  Managing Director [REPLACE: Name]
+                  {siteConfig.business.managingDirector}
                 </div>
                 <div className="text-xs text-slate-500">
-                  {siteConfig.business.tradeName}
+                  Managing Director, {siteConfig.business.tradeName}
                 </div>
               </div>
             </div>

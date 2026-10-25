@@ -101,7 +101,7 @@ export default function AdminLoginPage() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 className="w-full text-sm p-3.5 pl-10 rounded-xl bg-slate-900 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-500 font-medium"
-                placeholder="admin@omkarcontractor.com"
+                placeholder="1200rathore@gmail.com"
               />
               <Mail className="w-4 h-4 text-slate-400 absolute left-3.5 top-4" />
             </div>

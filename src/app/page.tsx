@@ -35,11 +35,13 @@ export default function HomePage() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             {/* Government Verified Pill */}
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs sm:text-sm font-semibold mb-6 shadow-sm">
-              <ShieldCheck className="w-4 h-4 text-emerald-400" />
+            <div className="inline-flex items-center flex-wrap gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs sm:text-sm font-semibold mb-6 shadow-sm">
+              <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
               <span>{t.hero.badge}</span>
               <span className="text-emerald-500 font-normal">|</span>
               <span className="font-mono text-emerald-200">Reg: {siteConfig.credentials.labourLicenceNo}</span>
+              <span className="text-emerald-500 font-normal hidden sm:inline">|</span>
+              <span className="font-mono text-emerald-200 hidden sm:inline">Udyam: {siteConfig.credentials.msmeRegNo}</span>
             </div>
 
             {/* Main Headline */}
@@ -124,14 +126,14 @@ export default function HomePage() {
 
           <div className="flex items-center gap-4">
             <div className="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
-              <Building2 className="w-6 h-6" />
+              <Clock className="w-6 h-6" />
             </div>
             <div>
               <div className="text-2xl sm:text-3xl font-black text-slate-900">
-                {siteConfig.business.factoriesServed}+
+                24/7
               </div>
               <div className="text-xs font-medium text-slate-500 mt-0.5">
-                {t.stats.factoriesServed}
+                {t.stats.shiftSupport}
               </div>
             </div>
           </div>
@@ -167,15 +169,15 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
+            <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
               <div className="flex items-center justify-between mb-3">
                 <span className="text-xs font-semibold text-slate-500">REGISTRATION NO</span>
                 <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded">
                   <CheckCircle2 className="w-3 h-3" /> {t.credentials.verifiedText}
                 </span>
               </div>
-              <div className="font-mono font-bold text-base text-industrial-950 mb-2">
+              <div className="font-mono font-bold text-sm text-industrial-950 mb-2 break-all">
                 {siteConfig.credentials.labourLicenceNo}
               </div>
               <p className="text-xs text-slate-500 leading-relaxed">
@@ -183,14 +185,29 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+            <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+              <div className="flex items-center justify-between mb-3">
+                <span className="text-xs font-semibold text-slate-500">UDYAM REG. NO</span>
+                <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded">
+                  <CheckCircle2 className="w-3 h-3" /> {t.credentials.verifiedText}
+                </span>
+              </div>
+              <div className="font-mono font-bold text-sm text-industrial-950 mb-2 break-all">
+                {siteConfig.credentials.msmeRegNo}
+              </div>
+              <p className="text-xs text-slate-500 leading-relaxed">
+                Ministry of Micro, Small & Medium Enterprises (MSME) Govt. of India verified registration.
+              </p>
+            </div>
+
+            <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
               <div className="flex items-center justify-between mb-3">
                 <span className="text-xs font-semibold text-slate-500">GSTIN</span>
                 <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded">
                   <CheckCircle2 className="w-3 h-3" /> {t.credentials.verifiedText}
                 </span>
               </div>
-              <div className="font-mono font-bold text-base text-industrial-950 mb-2">
+              <div className="font-mono font-bold text-sm text-industrial-950 mb-2 break-all">
                 {siteConfig.credentials.gstNo}
               </div>
               <p className="text-xs text-slate-500 leading-relaxed">
@@ -198,14 +215,14 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+            <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
               <div className="flex items-center justify-between mb-3">
                 <span className="text-xs font-semibold text-slate-500">EPFO CODE</span>
                 <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded">
                   <CheckCircle2 className="w-3 h-3" /> {t.credentials.verifiedText}
                 </span>
               </div>
-              <div className="font-mono font-bold text-base text-industrial-950 mb-2">
+              <div className="font-mono font-bold text-sm text-industrial-950 mb-2 break-all">
                 {siteConfig.credentials.pfCode}
               </div>
               <p className="text-xs text-slate-500 leading-relaxed">
@@ -213,14 +230,14 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+            <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
               <div className="flex items-center justify-between mb-3">
                 <span className="text-xs font-semibold text-slate-500">ESIC SUB-CODE</span>
                 <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded">
                   <CheckCircle2 className="w-3 h-3" /> {t.credentials.verifiedText}
                 </span>
               </div>
-              <div className="font-mono font-bold text-base text-industrial-950 mb-2">
+              <div className="font-mono font-bold text-sm text-industrial-950 mb-2 break-all">
                 {siteConfig.credentials.esicCode}
               </div>
               <p className="text-xs text-slate-500 leading-relaxed">

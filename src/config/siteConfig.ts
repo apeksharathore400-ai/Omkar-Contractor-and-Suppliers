@@ -2,13 +2,14 @@ export interface SiteConfig {
   business: {
     name: string;
     tradeName: string;
+    managingDirector: string;
     tagline: string;
     description: string;
     city: string;
     serviceArea: string[];
     yearsExperience: number;
     workersSuppliedApprox: number;
-    factoriesServed: number;
+    factoriesServed?: number;
     foundedYear: number;
   };
   contact: {
@@ -54,8 +55,9 @@ export interface SiteConfig {
  */
 export const siteConfig: SiteConfig = {
   business: {
-    name: "Omkar Contractor & Suppliers", // [REPLACE]
-    tradeName: "Omkar Contractor & Suppliers Pvt. Ltd.", // [REPLACE]
+    name: "Omkar Contractor & Suppliers",
+    tradeName: "Omkar Contractor & Suppliers Pvt. Ltd.",
+    managingDirector: "Paraveen/Purushottam Rathore",
     tagline: "Govt. Licensed & 100% Statutorily Compliant Industrial Manpower Supplier",
     description:
       "Supplying certified, disciplined, and reliable industrial workforce to automobile, engineering, pharma, and manufacturing factories across Indore and Madhya Pradesh industrial hubs.",
@@ -79,7 +81,7 @@ export const siteConfig: SiteConfig = {
     secondaryPhoneDisplay: "+91 94798 01200",
     phoneDisplay: "+91 73543 28919",
     emergencyPhone: "+91 73543 28919",
-    email: "contact@omkarcontractor.com", // [REPLACE]
+    email: "parvinrathore478@gmail.com",
     whatsappNumber: "917354328919",
     whatsappDisplay: "+91 73543 28919",
     address: {

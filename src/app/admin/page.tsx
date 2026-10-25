@@ -89,7 +89,7 @@ export default function AdminDashboardPage() {
           id: "QRY-102",
           name: "Dr. Arvind Mehta",
           phone: "9479801200",
-          email: "arvind.mehta@cyanopharma.com",
+          email: "arvind.mehta@cynopharma.com",
           subject: "Cleanroom Visual Inspection Staffing Query",
           message: "Seeking quotation for 15 female visual inspection workforce for manufacturing unit.",
           created_at: "2026-10-20T14:40:00Z",

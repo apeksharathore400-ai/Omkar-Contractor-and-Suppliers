@@ -46,11 +46,19 @@ export const Navbar: React.FC = () => {
               {language === "hi" ? "सरकारी अधिकृत" : "Govt. Licensed"}
             </span>
             <span className="hidden md:inline text-slate-300">
-              Reg. No: <strong className="text-white font-mono">{siteConfig.credentials.labourLicenceNo}</strong>
+              Reg: <strong className="text-white font-mono">{siteConfig.credentials.labourLicenceNo}</strong>
+            </span>
+            <span className="hidden md:inline text-slate-400">|</span>
+            <span className="hidden md:inline text-slate-300">
+              Udyam: <span className="text-white font-mono">{siteConfig.credentials.msmeRegNo}</span>
             </span>
             <span className="hidden lg:inline text-slate-400">|</span>
             <span className="hidden lg:inline text-slate-300">
               GST: <span className="text-white font-mono">{siteConfig.credentials.gstNo}</span>
+            </span>
+            <span className="hidden xl:inline text-slate-400">|</span>
+            <span className="hidden xl:inline text-slate-300">
+              EPFO: <span className="text-white font-mono">{siteConfig.credentials.pfCode}</span>
             </span>
           </div>
 

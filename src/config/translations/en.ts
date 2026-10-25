@@ -29,7 +29,7 @@ export const en = {
   stats: {
     yearsExp: "Years in Industrial Staffing",
     workersSupplied: "Verified Workers Supplied",
-    factoriesServed: "Factories & Manufacturing Plants",
+    shiftSupport: "24/7 Shift Support & Standby Reserves",
     complianceRate: "Statutory Compliance Record",
   },
   trustPillars: {
@@ -72,11 +72,12 @@ export const en = {
     title: "Statutory Registrations & Licences",
     subtitle: "Our credentials protect your factory from legal liabilities and labor audits.",
     labourLicence: "State Labour Commissioner Licence (CLRA)",
+    udyam: "MSME / Udyam Registration (Govt. of India)",
     gst: "GST Registration Certificate",
     pf: "Employees' Provident Fund (EPFO) Code",
     esic: "Employees' State Insurance (ESIC) Code",
     pan: "Permanent Account Number (PAN)",
-    downloadCert: "View Verification & Licences",
+    viewCert: "View Verification & Licences",
     verifiedText: "Verified & Current",
     complianceNote:
       "All monthly ECR PF challans, ESIC contribution slips, and wage register compliance sheets are submitted to client HR teams before billing.",

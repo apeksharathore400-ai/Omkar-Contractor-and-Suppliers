@@ -47,7 +47,7 @@ const initialAdminDocs: AdminDocument[] = [
     file_size: "2.4 MB",
     file_url: "data:text/plain;base64,RVNJQ19FUEZfRUNSX0NIQUxMQU5fU0VQVDIwMjY=",
     uploaded_at: "2026-10-18T14:15:00Z",
-    notes: "Monthly statutory payment receipt for audits with BPlast & Cyano Pharma.",
+    notes: "Monthly statutory payment receipt for audits with BPlast & Cyno Pharma.",
   },
   {
     id: "doc-4",
@@ -61,9 +61,9 @@ const initialAdminDocs: AdminDocument[] = [
   },
   {
     id: "doc-5",
-    title: "Cyano Pharma - Cleanroom Staffing Agreement",
+    title: "Cyno Pharma - Cleanroom Staffing Agreement",
     category: "contract",
-    file_name: "Cyano_Pharma_Cleanroom_SLA.pdf",
+    file_name: "Cyno_Pharma_Cleanroom_SLA.pdf",
     file_size: "1.5 MB",
     file_url: "data:text/plain;base64,Q3lhbm9fUGhhcm1hX0NsZWFucm9vbV9TTEE=",
     uploaded_at: "2026-10-20T16:40:00Z",
@@ -237,7 +237,7 @@ export default function AdminDocumentsPage() {
                 <option value="gst">GST Filings & Certificates</option>
                 <option value="esic_pf">ESIC / EPF Challans</option>
                 <option value="wage_sheet">Wage & Register of Workers</option>
-                <option value="contract">Client SLA & Contracts (BPlast/Cyano)</option>
+                <option value="contract">Client SLA & Contracts (BPlast/Cyno)</option>
                 <option value="other">Other Document</option>
               </select>
             </div>
@@ -264,7 +264,7 @@ export default function AdminDocumentsPage() {
               type="text"
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
-              placeholder="e.g. Shared with Cyano Pharma audit committee on 20th Oct"
+              placeholder="e.g. Shared with Cyno Pharma audit committee on 20th Oct"
               className="w-full text-xs p-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-amber-500 font-medium"
             />
           </div>
@@ -308,7 +308,7 @@ export default function AdminDocumentsPage() {
             <option value="gst">GST</option>
             <option value="esic_pf">ESIC / EPF</option>
             <option value="wage_sheet">Wage Sheet</option>
-            <option value="contract">Contracts (BPlast / Cyano)</option>
+            <option value="contract">Contracts (BPlast / Cyno)</option>
             <option value="other">Other</option>
           </select>
         </div>
