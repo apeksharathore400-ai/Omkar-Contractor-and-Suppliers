@@ -1,4 +1,4 @@
-# Labour Contractor Website: Antigravity Kit
+# Labour Contractor Website: 
 
 A ready-to-use kit for building a website for a registered labour contractor
 (supplies workers to factories) using Google Antigravity.
